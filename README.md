@@ -1,23 +1,16 @@
+<p align="center">
+  <a name="whoami"><img src="assets/terminal.svg" alt="$ whoami: Sergio Garcia (@MrCloudSec). Security Researcher at BeyondTrust Phantom Labs, Former Founding Engineer at Prowler. Research areas: AI security, cloud security, privilege escalation and threat detection." width="760"/></a>
+</p>
+
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/b5c75e2e-e7bc-42a2-ad31-ea556d1e99ed" alt="Welcome!" width="300"/>
-
-  <br/>
-  <br/>
-
-  <p><strong>Security Researcher at <a href="https://www.beyondtrust.com/labs">BeyondTrust Phantom Labs</a></strong></p>
-  <p><strong>Ex-Founding Engineer at <a href="https://github.com/prowler-cloud/prowler">Prowler</a></strong></p>
-  <a href="https://www.linkedin.com/in/mrcloudsec/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/mrcloudsec/"><img src="assets/badge-linkedin.svg" alt="Connect on LinkedIn"/></a>
   <a href="https://twitter.com/intent/follow?screen_name=MrCloudSec"><img src="https://img.shields.io/twitter/follow/MrCloudSec"/></a>
-  <a href="mailto:hello@mistercloudsec.com"><img src="https://img.shields.io/badge/Email-hello%40mistercloudsec.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email Badge"/></a>
+  <a href="mailto:hello@mistercloudsec.com"><img src="assets/badge-email.svg" alt="hello@mistercloudsec.com"/></a>
 </div>
 
 ---
 
-### About
-
-Security Researcher focused on AI and Cloud security, with recent work on AWS Bedrock and AgentCore, identity-centric attack paths, and automated threat detection.
-
-### Research
+### ~/research
 
 - [Package Name to Role Credentials in Code Interpreter: Two RCE CVEs in the AgentCore Python SDK](https://www.beyondtrust.com/blog/entry/amazon-bedrock-agentcore-python-sdk-rce-cves)<br>
   <sub>Featured in [AWS Security Digest #281](https://awssecuritydigest.com/past-issues/aws-security-digest-281) · [CloudSecList #358](https://cloudseclist.com/issues/issue-358/)</sub><br>
@@ -33,12 +26,7 @@ Security Researcher focused on AI and Cloud security, with recent work on AWS Be
 - [Bedrock's New API Keys: Convenience at a Hidden Security Cost](https://prowler.com/blog/bedrocks-new-api-keys-convenience-at-a-hidden-security-cost/)<br>
   <sub>Featured in [AWS Security Digest #223](https://awssecuritydigest.com/past-issues/aws-security-digest-223)</sub>
 
-### Articles
-
-- [Your AI Agents Have Credentials. Do You Know What They Can Reach?](https://www.cybersecurity-insiders.com/your-ai-agents-have-credentials-do-you-know-what-they-can-reach/)<br>
-  <sub>Cybersecurity Insiders, November 2026</sub>
-
-### CVEs
+### ~/cves
 
 - [CVE-2026-16796](https://www.cve.org/CVERecord?id=CVE-2026-16796) - RCE via pip extras in the AgentCore Python SDK (High, CVSS 8.4)<br>
   <sub>Credited in [AWS Security Bulletin 2026-065](https://aws.amazon.com/security/security-bulletins/2026-065-aws/)</sub>
@@ -47,11 +35,11 @@ Security Researcher focused on AI and Cloud security, with recent work on AWS Be
 - [CVE-2026-11931](https://www.cve.org/CVERecord?id=CVE-2026-11931) - World-readable auth token in Kiro IDE (Medium, CVSS 6.8)<br>
   <sub>Credited in [AWS Security Bulletin 2026-045](https://aws.amazon.com/security/security-bulletins/2026-045-aws/)</sub>
 
-### Tools
+### ~/tools
 
 - [bedrock-keys-security](https://github.com/BeyondTrust/bedrock-keys-security) - security toolkit for AWS Bedrock API keys: scanning, key forensics, privilege-escalation analysis, and incident response
 
-### Talks
+### ~/talks
 
 - **[Black Hat Arsenal USA 2026](https://blackhat.com/us-26/arsenal/schedule/index.html#bedrock-keys-security-bks-hunting-phantom-iam-users-created-by-aws-bedrock-api-keys-52541)**: Bedrock Keys Security (BKS): Hunting Phantom IAM Users Created by AWS Bedrock API Keys
 - **RootedCON Madrid 2026**: The Phantom of the Infrastructure: The Invisible Threat in Bedrock API Keys
@@ -62,7 +50,7 @@ Security Researcher focused on AI and Cloud security, with recent work on AWS Be
 - **DEF CON Cloud Village 2022**: Prowler Open Source Cloud Security: A Deep Dive Workshop
 - **BSides Las Vegas 2022**: Prowler Open Source Cloud Security: A Deep Dive Workshop
 
-### Certifications
+### ~/certs
 
 - AWS Certified Solutions Architect – Professional
 - AWS Certified Solutions Architect – Associate
@@ -72,5 +60,5 @@ Security Researcher focused on AI and Cloud security, with recent work on AWS Be
 ---
 
 <p align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=MrCloudSec.MrCloudSec" alt="Visitor count"/>
+  <a name="visitors"><img src="https://visitor-badge.laobi.icu/badge?page_id=MrCloudSec.MrCloudSec" alt="Visitor count"/></a>
 </p>
