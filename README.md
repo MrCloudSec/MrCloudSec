@@ -1,5 +1,5 @@
 <p align="center">
-  <a name="whoami"><img src="assets/terminal.svg" alt="$ whoami: Sergio Garcia (@MrCloudSec). Security Researcher at BeyondTrust Phantom Labs, Former Founding Engineer at Prowler. Research areas: AI security, cloud security, privilege escalation and threat detection." width="760"/></a>
+  <a name="whoami"><img src="assets/terminal.svg" alt="$ whoami: Sergio Garcia (@MrCloudSec). Security Researcher at BeyondTrust Phantom Labs, Former Founding Engineer at Prowler. Research areas on AWS: AI security, cloud security, privilege escalation and threat detection." width="760"/></a>
 </p>
 
 <div align="center">
